@@ -10,6 +10,14 @@ FinReady is a static product prototype exploring how finance operations, workfor
 
 **Important:** This is a frontend showcase, not a live AI finance service. Demonstration screens do not establish working AI inference, real payroll processing, secure authentication or production financial transactions.
 
+## Visual walkthrough
+
+[![FinReady public static homepage with the prototype scope notice](case-studies/media/home.png)](https://lumen-void.github.io/finready-static-showcase/)
+
+*Actual capture of the public static prototype. Content, charts and figures are illustrative.*
+
+[Detailed frontend case study](case-studies/overview.md) · [View the tools catalogue screenshot](case-studies/media/tools.png)
+
 ## Explore the product surfaces
 
 | Area | Included screens |
@@ -41,7 +49,7 @@ Open [http://localhost:8000](http://localhost:8000). The public demo is also ava
 
 ## Project status
 
-Public frontend prototype. Backend services, authentication, real AI integrations, financial data and transactions are outside the scope of this static showcase.
+Public frontend prototype. Backend services, authentication, real AI integrations, financial data and transactions are outside the scope of this static showcase. Public demo forms do not submit or save entered information. All metrics and examples are illustrative.
 
 ---
 
